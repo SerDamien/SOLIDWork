@@ -1,0 +1,15 @@
+CREATE TABLE IF NOT EXISTS orders (
+                    id int PRIMARY KEY,
+                    device VARCHAR(255) NOT NULL
+                    payed boolean);
+
+create table if not exists users (
+                    id BIGINT AUTO_INCREMENT PRIMARY KEY,
+                    name varchar(255) NOT NULL,
+                    age int);
+
+create table if not exists devices (
+                    id BIGINT AUTO_INCREMENT PRIMARY KEY
+                    name varchar(255) NOT NULL,
+                    type varchar(255) NOT NULL,
+                    count int);
